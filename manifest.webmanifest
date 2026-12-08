@@ -1,0 +1,16 @@
+{
+  "name": "El Rincón de Papá Quique",
+  "short_name": "Papá Quique",
+  "description": "Cuentas, huevos, pollos, cerdos y estadísticas de la finca. Funciona sin internet.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3EFE6",
+  "theme_color": "#174D31",
+  "lang": "es",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
